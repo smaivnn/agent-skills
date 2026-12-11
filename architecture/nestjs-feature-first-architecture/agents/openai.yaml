@@ -1,0 +1,3 @@
+interface:
+  display_name: "NestJS Feature-first Architecture"
+  short_description: "업무 소유권과 UseCase를 기준으로 NestJS 구조·DI·저장 경계를 설계합니다"
